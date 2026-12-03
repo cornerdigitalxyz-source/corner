@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 68 68" role="img" aria-label="Corner Digital">
+  <rect width="68" height="68" fill="#0A1530"/>
+  <path d="M6 62 V6 H62" fill="none" stroke="#F4F3EF" stroke-width="6" stroke-linecap="square"/>
+  <path d="M22 20 L50 34 L37 38 L44 52 L38 55 L31 41 L22 50 Z" fill="#FF5A1F" stroke="#F4F3EF" stroke-width="3" stroke-linejoin="round"/>
+</svg>
