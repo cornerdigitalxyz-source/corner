@@ -1,0 +1,30 @@
+{
+  "name": "corner",
+  "version": "1.0.0",
+  "description": "Corner Digital marketing site",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "node build.mjs",
+    "start": "npm run build && node scripts/serve.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cornerdigitalxyz-source/corner.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/cornerdigitalxyz-source/corner/issues"
+  },
+  "homepage": "https://github.com/cornerdigitalxyz-source/corner#readme",
+  "devDependencies": {
+    "@fontsource/inter": "^5.3.0",
+    "@fontsource/space-grotesk": "^5.3.0",
+    "esbuild": "^0.28.2",
+    "puppeteer-core": "^26.0.0",
+    "sharp": "^0.35.6",
+    "three": "^0.187.0"
+  }
+}
